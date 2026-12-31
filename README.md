@@ -1,4 +1,4 @@
-## Hi, I'm Gufran 👋
+## Hi, I'm Gufran
 
 **Aspiring Data Analyst &amp; Data Engineer | Python • SQL • Java**
 
@@ -6,20 +6,20 @@
 
 ---
 
-## 💫 About Me
+##  About Me
 
-- 🔭 **Currently working on:** Data Analytics projects, Python-based analysis and Java application development
-- 🌱 **Currently learning:** Data Engineering, Big Data, Docker, Linux, data pipelines and application deployment
-- 🤝 **Looking to collaborate on:** Data Analytics, Data Engineering, Big Data and Python projects
-- 🧩 **Looking for help with:** Scalable data pipelines, containerization, Big Data workflows and deployment practices
-- 💬 **Ask me about:** Python, SQL, Pandas, NumPy, Matplotlib, Java, JSP, Servlets, MySQL and Linux
-- 📫 **Reach me at:** [gufran.msit@gmail.com](mailto:gufran.msit@gmail.com)
+-  **Currently working on:** Data Analytics projects, Python-based analysis and Java application development
+-  **Currently learning:** Data Engineering, Big Data, Docker, Linux, data pipelines and application deployment
+-  **Looking to collaborate on:** Data Analytics, Data Engineering, Big Data and Python projects
+-  **Looking for help with:** Scalable data pipelines, containerization, Big Data workflows and deployment practices
+-  **Ask me about:** Python, SQL, Pandas, NumPy, Matplotlib, Java, JSP, Servlets, MySQL and Linux
+-  **Reach me at:** [gufran.msit@gmail.com](mailto:gufran.msit@gmail.com)
 
 ---
 
 ## 💻 Tech Stack
 
-<p align="left"><b>Programming Languages</b></p>
+<p align="centerleft"><b>Programming Languages</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" height="28" alt="Python" />
@@ -28,7 +28,7 @@
   <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" height="28" alt="LaTeX" />
 </p>
 
-<p align="left"><b>Data Analytics &amp; Databases</b></p>
+<p align="center"><b>Data Analytics &amp; Databases</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="28" alt="Pandas" />
@@ -40,7 +40,7 @@
   <img src="https://img.shields.io/badge/Firebase-A08021?style=for-the-badge&logo=firebase&logoColor=ffcd34" height="28" alt="Firebase" />
 </p>
 
-<p align="left"><b>Web &amp; Backend Development</b></p>
+<p align="center"><b>Web &amp; Backend Development</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" height="28" alt="Hibernate" />
@@ -49,7 +49,7 @@
   <img src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" height="28" alt="Tailwind CSS" />
 </p>
 
-<p align="left"><b>Cloud, DevOps &amp; Tools</b></p>
+<p align="center"><b>Cloud, DevOps &amp; Tools</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" height="28" alt="AWS" />
