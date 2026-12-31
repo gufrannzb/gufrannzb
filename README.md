@@ -1,5 +1,3 @@
-<div align="center">
-
 # 💫 About Me:
 
 🔭 **Currently Working On:** Data Analytics projects, Python-based analysis, and Java application development.<br>
@@ -49,20 +47,18 @@
 
 ## 📊 GitHub Stats
 
-<p align="center">
+<p align="left">
   <img width="495" src="https://github-readme-stats.shion.dev/api?username=gufrannzb&theme=default&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
 </p>
-<p align="center">
+<p align="left">
   <img width="495" src="https://streak-stats.demolab.com/?user=gufrannzb&theme=default&hide_border=false" alt="GitHub Streak" />
 </p>
-<p align="center">
+<p align="left">
   <img width="495" src="https://github-readme-stats.shion.dev/api/top-langs/?username=gufrannzb&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
 </p>
 
 ---
 
 [![Profile Views](https://komarev.com/ghpvc/?username=gufrannzb&icon=0&color=blue)](https://visitcount.itsvg.in)
-
-</div>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
