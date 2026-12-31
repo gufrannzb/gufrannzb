@@ -50,14 +50,18 @@
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=gufrannzb&theme=default&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
+  <img align="top" height="195" src="https://github-readme-stats.shion.dev/api?username=gufrannzb&theme=default&hide_border=false&include_all_commits=false&count_private=false&text_bold=false&show_icons=true" alt="GitHub Stats" />
   &nbsp;
-  <img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=gufrannzb&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
+  <img align="top" height="195" src="https://github-readme-stats.shion.dev/api/top-langs/?username=gufrannzb&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
 </p>
 
 <p align="left">
   <img width="100%" src="https://streak-stats.demolab.com/?user=gufrannzb&theme=default&hide_border=false" alt="GitHub Streak" />
 </p>
+
+---
+
+[![Profile Views](https://komarev.com/ghpvc/?username=gufrannzb&icon=0&color=blue)](https://visitcount.itsvg.in)
 ---
 
 [![Profile Views](https://komarev.com/ghpvc/?username=gufrannzb&icon=0&color=blue)](https://visitcount.itsvg.in)
