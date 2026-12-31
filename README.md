@@ -19,7 +19,7 @@
 
 ## 💻 Tech Stack
 
-<p align="centerleft"><b>Programming Languages</b></p>
+<p align="center"><b>Programming Languages</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" height="28" alt="Python" />
@@ -27,6 +27,8 @@
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" height="28" alt="C" />
   <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" height="28" alt="LaTeX" />
 </p>
+
+<br>
 
 <p align="center"><b>Data Analytics &amp; Databases</b></p>
 
@@ -40,6 +42,8 @@
   <img src="https://img.shields.io/badge/Firebase-A08021?style=for-the-badge&logo=firebase&logoColor=ffcd34" height="28" alt="Firebase" />
 </p>
 
+<br>
+
 <p align="center"><b>Web &amp; Backend Development</b></p>
 
 <p align="center">
@@ -48,6 +52,8 @@
   <img src="https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" height="28" alt="Apache Maven" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" height="28" alt="Tailwind CSS" />
 </p>
+
+<br>
 
 <p align="center"><b>Cloud, DevOps &amp; Tools</b></p>
 
