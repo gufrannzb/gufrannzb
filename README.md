@@ -1,13 +1,13 @@
 # 💫 About Me:
 
-🔭 **Currently Working On:** Data Analytics projects, Python-based analysis, and Java application development.<br>
-🌱 **Currently Learning:** Data Engineering, Big Data technologies, Docker, Linux, data pipelines, and application deployment.<br>
-👯 **Looking to Collaborate On:** Data Analytics, Data Engineering, Big Data, and Python-based projects.<br>
-🤝 **Looking for Help With:** Scalable data pipelines, containerization, Big Data workflows, and deployment practices.<br>
-💬 **Ask Me About:** Python, SQL, Pandas, NumPy, Matplotlib, Java, JSP, Servlets, MySQL, and Linux.<br>
-📫 **How to Reach Me:** [gufran.msit@gmail.com](mailto:gufran.msit@gmail.com)<br>
-💼 **Open to:** Entry-level opportunities and internships in Data Analytics, Data Engineering, and Big Data.<br>
-⚡ **Fun Fact:** I enjoy exploring datasets, building applications, and experimenting with technologies that turn ideas into practical solutions.
+**Currently Working On:** Data Analytics projects, Python-based analysis, and Java application development.<br><br>
+**Currently Learning:** Data Engineering, Big Data technologies, Docker, Linux, data pipelines, and application deployment.<br><br>
+**Looking to Collaborate On:** Data Analytics, Data Engineering, Big Data, and Python-based projects.<br><br>
+**Looking for Help With:** Scalable data pipelines, containerization, Big Data workflows, and deployment practices.<br><br>
+**Ask Me About:** Python, SQL, Pandas, NumPy, Matplotlib, Java, JSP, Servlets, MySQL, and Linux.<br>
+**How to Reach Me:** [gufran.msit@gmail.com](mailto:gufran.msit@gmail.com)<br>
+**Open to:** Entry-level opportunities and internships in Data Analytics, Data Engineering, and Big Data.<br><br>
+**Fun Fact:** I enjoy exploring datasets, building applications, and experimenting with technologies that turn ideas into practical solutions.
 
 ---
 
