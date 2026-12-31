@@ -13,7 +13,7 @@
 -  **Looking to collaborate on:** Data Analytics, Data Engineering, Big Data and Python projects
 -  **Looking for help with:** Scalable data pipelines, containerization, Big Data workflows and deployment practices
 -  **Ask me about:** Python, SQL, Pandas, NumPy, Matplotlib, Java, JSP, Servlets, MySQL and Linux
-- **Reach me at:** [![gufran.msit@gmail.com](https://img.shields.io/badge/gufran.msit%40gmail.com-EAECEF?style=flat&logo=gmail&logoColor=24292E)](mailto:gufran.msit@gmail.com)
+- **Reach me at:** [![gufran.msit@gmail.com](https://img.shields.io/badge/gufran.msit%40gmail.com-EAECEF?style=flat&logo=gmail&logoColor=58A6FF)](mailto:gufran.msit@gmail.com)
 
 ---
 
