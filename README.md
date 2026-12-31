@@ -1,71 +1,18 @@
-<div align="center">
+# 💫 About Me:
+🔭 Currently Working On: Data Analytics projects, Python-based analysis, and Java application development.<br><br>🌱 Currently Learning: Data Engineering, Big Data technologies, Docker, Linux, data pipelines, and application deployment.<br><br>👯 Looking to Collaborate On: Data Analytics, Data Engineering, Big Data, and Python-based projects.<br><br>🤝 Looking for Help With: Scalable data pipelines, containerization, Big Data workflows, and deployment practices.<br><br>💬 Ask Me About: Python, SQL, Pandas, NumPy, Matplotlib, Java, JSP, Servlets, MySQL, and Linux.<br><br>📫 How to Reach Me: gufran.msit@gmail.com<br><br>💼 Open to: Entry-level opportunities and internships in Data Analytics, Data Engineering, and Big Data.<br><br>⚡ Fun Fact: I enjoy exploring datasets, building applications, and experimenting with technologies that turn ideas into practical solutions.
 
-# Hi, I'm Mohd Gufran 👋
-### BCA Student | Aspiring Data Analyst & Full-Stack Developer
 
-Based in Kolkata, India · Building data-driven applications and clean backend systems.
+## 🌐 Socials:
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/gufrannzb) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/gufrannzb) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/gufrannzb) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/gufrannzb) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gufran.msit@gmail.com) 
 
-[![GitHub](https://img.shields.io/badge/GitHub-gufrannzb-181717?style=for-the-badge&logo=github)](https://github.com/gufrannzb)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/your-linkedin-username)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
-
-</div>
-
----
-
-### About Me
-- Pursuing **Bachelor of Computer Applications (BCA)** at Meghnad Saha Institute of Technology (MAKAUT).
-- Passionate about turning raw data into insights with **Python & Pandas** and building modular web apps using **Java, Spring Boot, MySQL, and React**.
-- Focused on clean architecture (MVC, DAO, Service layers) and practical problem-solving.
-- Open to **Data Analytics** and **Software Development** internships.
+# 💻 Tech Stack:
+![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=for-the-badge&logo=bitwarden&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=gufrannzb&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=gufrannzb&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=gufrannzb&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=gufrannzb&icon=0&color=0)](https://visitcount.itsvg.in)
 
-### Tech Stack
-
-**Languages**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Frameworks & Libraries**  
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**Databases & Tools**  
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
----
-
-### Featured Projects
-
-#### 1. Netflix Exploratory Data Analysis (EDA)
-*An end-to-end data analysis project uncovering content trends, country-wise distribution, and genre patterns on Netflix.*
-- **Tech:** Python, Pandas, Matplotlib, Jupyter Notebook
-- **Highlights:** Data cleaning, missing-value handling, release-year & genre breakdowns, and exported visual charts.
-- [View Repository →](https://github.com/gufrannzb) *(replace with exact repo link)*
-
-#### 2. Student Skill Management System (SSMS)
-*A full-stack web application built with a team of 5 to manage student skill assessments and certifications.*
-- **Tech:** Java EE (Servlets, JSP, JSTL), JDBC, MySQL, MVC/DAO Architecture
-- **Highlights:** Role-based authentication with failed-attempt account locking, MCQ skill tests, high-score retention, 10-day cooldown locks (80%+ score), and automated PDF certificate generation.
-- [View Repository →](https://github.com/gufrannzb) *(replace with exact repo link)*
-
----
-
-### GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gufrannzb&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gufrannzb&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
