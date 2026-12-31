@@ -19,18 +19,18 @@
 
 ## 💻 Tech Stack
 
-<p align="center"><b>Programming Languages</b></p>
+<p align="left"><b>Programming Languages</b></p>
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" height="28" alt="Python" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" height="28" alt="Java" />
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" height="28" alt="C" />
   <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" height="28" alt="LaTeX" />
 </p>
 
-<p align="center"><b>Data Analytics &amp; Databases</b></p>
+<p align="left"><b>Data Analytics &amp; Databases</b></p>
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="28" alt="Pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="28" alt="NumPy" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" height="28" alt="Matplotlib" />
@@ -40,18 +40,18 @@
   <img src="https://img.shields.io/badge/Firebase-A08021?style=for-the-badge&logo=firebase&logoColor=ffcd34" height="28" alt="Firebase" />
 </p>
 
-<p align="center"><b>Web &amp; Backend Development</b></p>
+<p align="left"><b>Web &amp; Backend Development</b></p>
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" height="28" alt="Hibernate" />
   <img src="https://img.shields.io/badge/Apache%20Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black" height="28" alt="Apache Tomcat" />
   <img src="https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" height="28" alt="Apache Maven" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" height="28" alt="Tailwind CSS" />
 </p>
 
-<p align="center"><b>Cloud, DevOps &amp; Tools</b></p>
+<p align="left"><b>Cloud, DevOps &amp; Tools</b></p>
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" height="28" alt="AWS" />
   <img src="https://img.shields.io/badge/Docker-0DB7ED?style=for-the-badge&logo=docker&logoColor=white" height="28" alt="Docker" />
   <img src="https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=white" height="28" alt="Linux" />
@@ -66,7 +66,7 @@
 
 ## 📊 GitHub Stats
 
-<p align="center">
+<p align="left">
   <img width="49%" src="https://github-readme-stats.shion.dev/api?username=gufrannzb&theme=default&show_icons=true&card_width=450&line_height=20" alt="GitHub Stats" />
   &nbsp;
   <img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=gufrannzb&theme=default&layout=compact&langs_count=6&card_width=450" alt="Top Languages" />
@@ -77,7 +77,7 @@
 
 ## 🌐 Connect With Me
 
-<p align="center">
+<p align="left">
   <a href="https://linkedin.com/in/gufrannzb">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
   </a>
