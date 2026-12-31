@@ -1,17 +1,17 @@
+<div align="center">
+
 # 💫 About Me:
 
-- 🔭 **Currently Working On:** Data Analytics projects, Python-based analysis, and Java application development.
-- 🌱 **Currently Learning:** Data Engineering, Big Data technologies, Docker, Linux, data pipelines, and application deployment.
-- 👯 **Looking to Collaborate On:** Data Analytics, Data Engineering, Big Data, and Python-based projects.
-- 🤝 **Looking for Help With:** Scalable data pipelines, containerization, Big Data workflows, and deployment practices.
-- 💬 **Ask Me About:** Python, SQL, Pandas, NumPy, Matplotlib, Java, JSP, Servlets, MySQL, and Linux.
-- 📫 **How to Reach Me:** [gufran.msit@gmail.com](mailto:gufran.msit@gmail.com)
-- 💼 **Open to:** Entry-level opportunities and internships in Data Analytics, Data Engineering, and Big Data.
-- ⚡ **Fun Fact:** I enjoy exploring datasets, building applications, and experimenting with technologies that turn ideas into practical solutions.
+🔭 **Currently Working On:** Data Analytics projects, Python-based analysis, and Java application development.<br>
+🌱 **Currently Learning:** Data Engineering, Big Data technologies, Docker, Linux, data pipelines, and application deployment.<br>
+👯 **Looking to Collaborate On:** Data Analytics, Data Engineering, Big Data, and Python-based projects.<br>
+🤝 **Looking for Help With:** Scalable data pipelines, containerization, Big Data workflows, and deployment practices.<br>
+💬 **Ask Me About:** Python, SQL, Pandas, NumPy, Matplotlib, Java, JSP, Servlets, MySQL, and Linux.<br>
+📫 **How to Reach Me:** [gufran.msit@gmail.com](mailto:gufran.msit@gmail.com)<br>
+💼 **Open to:** Entry-level opportunities and internships in Data Analytics, Data Engineering, and Big Data.<br>
+⚡ **Fun Fact:** I enjoy exploring datasets, building applications, and experimenting with technologies that turn ideas into practical solutions.
 
 ---
-
-<div align="center">
 
 ## 🌐 Socials
 
@@ -50,18 +50,18 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="495" src="https://github-readme-stats.shion.dev/api?username=gufrannzb&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
+  <img width="495" src="https://github-readme-stats.shion.dev/api?username=gufrannzb&theme=default&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
 </p>
 <p align="center">
-  <img width="495" src="https://streak-stats.demolab.com/?user=gufrannzb&theme=dark&hide_border=false" alt="GitHub Streak" />
+  <img width="495" src="https://streak-stats.demolab.com/?user=gufrannzb&theme=default&hide_border=false" alt="GitHub Streak" />
 </p>
 <p align="center">
-  <img width="495" src="https://github-readme-stats.shion.dev/api/top-langs/?username=gufrannzb&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
+  <img width="495" src="https://github-readme-stats.shion.dev/api/top-langs/?username=gufrannzb&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
 </p>
 
 ---
 
-[![Profile Views](https://komarev.com/ghpvc/?username=gufrannzb&icon=0&color=0)](https://visitcount.itsvg.in)
+[![Profile Views](https://komarev.com/ghpvc/?username=gufrannzb&icon=0&color=blue)](https://visitcount.itsvg.in)
 
 </div>
 
