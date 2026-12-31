@@ -66,10 +66,11 @@
 
 ## 📊 GitHub Stats
 
-<img align="left" width="49%" src="https://github-readme-stats.shion.dev/api?username=gufrannzb&theme=default&show_icons=true&card_width=450&line_height=24" alt="GitHub Stats" />
-<img align="right" width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=gufrannzb&theme=default&layout=compact&langs_count=8&card_width=450" alt="Top Languages" />
-<br clear="all" />
-<br />
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=gufrannzb&theme=default&show_icons=true&card_width=450&line_height=20" alt="GitHub Stats" />
+  &nbsp;
+  <img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=gufrannzb&theme=default&layout=compact&langs_count=6&card_width=450" alt="Top Languages" />
+</p>
 <img width="100%" src="https://streak-stats.demolab.com/?user=gufrannzb&theme=default&card_width=900&card_height=195" alt="GitHub Streak" />
 
 ---
