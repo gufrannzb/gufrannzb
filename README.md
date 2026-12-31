@@ -49,22 +49,15 @@
 
 ## 📊 GitHub Stats
 
-<table width="100%">
-  <tr>
-    <td width="55%" align="center">
-      <img width="100%" src="https://github-readme-stats.shion.dev/api?username=gufrannzb&theme=default&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
-    </td>
-    <td width="45%" align="center">
-      <img width="100%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=gufrannzb&theme=default&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img width="100%" src="https://streak-stats.demolab.com/?user=gufrannzb&theme=default&hide_border=true" alt="GitHub Streak" />
-    </td>
-  </tr>
-</table>
+<p align="left">
+  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=gufrannzb&theme=default&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
+  &nbsp;
+  <img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=gufrannzb&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
+</p>
 
+<p align="left">
+  <img width="100%" src="https://streak-stats.demolab.com/?user=gufrannzb&theme=default&hide_border=false" alt="GitHub Streak" />
+</p>
 ---
 
 [![Profile Views](https://komarev.com/ghpvc/?username=gufrannzb&icon=0&color=blue)](https://visitcount.itsvg.in)
